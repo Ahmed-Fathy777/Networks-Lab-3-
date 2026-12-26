@@ -1,0 +1,4 @@
+received=44, unique_seqs=44, missing=0, repeats=0
+[STATS N=12] min=25.020 mean=26.869 max=29.240
+[STATS N=12] min=27.430 mean=29.207 max=30.000
+[STATS N=12] min=25.000 mean=25.612 max=26.930
